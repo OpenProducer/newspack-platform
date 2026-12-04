@@ -254,6 +254,7 @@ return array(
     'Newspack\\Reader_Segment_Condition_Matcher' => $baseDir . '/includes/plugins/woocommerce/class-reader-segment-condition-matcher.php',
     'Newspack\\Reader_Segment_Eligibility' => $baseDir . '/includes/plugins/woocommerce/class-reader-segment-eligibility.php',
     'Newspack\\Recaptcha' => $baseDir . '/includes/class-recaptcha.php',
+    'Newspack\\Registration_Warnings' => $baseDir . '/includes/class-registration-warnings.php',
     'Newspack\\Renewal' => $baseDir . '/includes/plugins/woocommerce-subscriptions/class-renewal.php',
     'Newspack\\Salesforce' => $baseDir . '/includes/class-salesforce.php',
     'Newspack\\Search_Authors_Limit' => $baseDir . '/includes/plugins/co-authors-plus/class-search-authors-limit.php',

@@ -3,7 +3,7 @@
         'name' => 'automattic/newspack-popups',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => 'f1556e07ba252ee2b09a8b40cddae409aab7c353',
+        'reference' => '930664152cde094cd62e05890b9cff23d9c5aece',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'automattic/newspack-popups' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => 'f1556e07ba252ee2b09a8b40cddae409aab7c353',
+            'reference' => '930664152cde094cd62e05890b9cff23d9c5aece',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

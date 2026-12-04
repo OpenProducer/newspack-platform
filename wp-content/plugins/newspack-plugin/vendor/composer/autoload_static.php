@@ -339,6 +339,7 @@ class ComposerStaticInite1c1d8dbacb22d78fc6e55362fc24a2f
         'Newspack\\Reader_Segment_Condition_Matcher' => __DIR__ . '/../..' . '/includes/plugins/woocommerce/class-reader-segment-condition-matcher.php',
         'Newspack\\Reader_Segment_Eligibility' => __DIR__ . '/../..' . '/includes/plugins/woocommerce/class-reader-segment-eligibility.php',
         'Newspack\\Recaptcha' => __DIR__ . '/../..' . '/includes/class-recaptcha.php',
+        'Newspack\\Registration_Warnings' => __DIR__ . '/../..' . '/includes/class-registration-warnings.php',
         'Newspack\\Renewal' => __DIR__ . '/../..' . '/includes/plugins/woocommerce-subscriptions/class-renewal.php',
         'Newspack\\Salesforce' => __DIR__ . '/../..' . '/includes/class-salesforce.php',
         'Newspack\\Search_Authors_Limit' => __DIR__ . '/../..' . '/includes/plugins/co-authors-plus/class-search-authors-limit.php',

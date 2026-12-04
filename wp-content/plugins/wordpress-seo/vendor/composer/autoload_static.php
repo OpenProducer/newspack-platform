@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInit1909a4bec07ec13f0c8b7ca0ef808bd3
+class ComposerStaticInit8457b57d03e1152a1b1be6fe228636e3
 {
     public static $prefixLengthsPsr4 = array (
         'C' =>
@@ -613,6 +613,8 @@ class ComposerStaticInit1909a4bec07ec13f0c8b7ca0ef808bd3
         'Yoast\\WP\\SEO\\Abilities\\Application\\Abstract_Fields_Updater' => __DIR__ . '/../..' . '/src/abilities/application/abstract-fields-updater.php',
         'Yoast\\WP\\SEO\\Abilities\\Application\\Archive_And_Special_Page_SEO_Settings_Collector' => __DIR__ . '/../..' . '/src/abilities/application/archive-and-special-page-seo-settings-collector.php',
         'Yoast\\WP\\SEO\\Abilities\\Application\\Archive_And_Special_Page_SEO_Settings_Updater' => __DIR__ . '/../..' . '/src/abilities/application/archive-and-special-page-seo-settings-updater.php',
+        'Yoast\\WP\\SEO\\Abilities\\Application\\Author_SEO_Data_Collector' => __DIR__ . '/../..' . '/src/abilities/application/author-seo-data-collector.php',
+        'Yoast\\WP\\SEO\\Abilities\\Application\\Author_SEO_Data_Updater' => __DIR__ . '/../..' . '/src/abilities/application/author-seo-data-updater.php',
         'Yoast\\WP\\SEO\\Abilities\\Application\\Author_Schema_Updater' => __DIR__ . '/../..' . '/src/abilities/application/author-schema-updater.php',
         'Yoast\\WP\\SEO\\Abilities\\Application\\Feature_Status_Updater' => __DIR__ . '/../..' . '/src/abilities/application/feature-status-updater.php',
         'Yoast\\WP\\SEO\\Abilities\\Application\\Llms_Txt_Status_Updater' => __DIR__ . '/../..' . '/src/abilities/application/llms-txt-status-updater.php',
@@ -630,6 +632,9 @@ class ComposerStaticInit1909a4bec07ec13f0c8b7ca0ef808bd3
         'Yoast\\WP\\SEO\\Abilities\\Domain\\Score_Result' => __DIR__ . '/../..' . '/src/abilities/domain/score-result.php',
         'Yoast\\WP\\SEO\\Abilities\\Infrastructure\\Abstract_Field_Map' => __DIR__ . '/../..' . '/src/abilities/infrastructure/abstract-field-map.php',
         'Yoast\\WP\\SEO\\Abilities\\Infrastructure\\Abstract_SEO_Field_Map' => __DIR__ . '/../..' . '/src/abilities/infrastructure/abstract-seo-field-map.php',
+        'Yoast\\WP\\SEO\\Abilities\\Infrastructure\\Author_Identifier_Resolver' => __DIR__ . '/../..' . '/src/abilities/infrastructure/author-identifier-resolver.php',
+        'Yoast\\WP\\SEO\\Abilities\\Infrastructure\\Author_SEO_Field_Map' => __DIR__ . '/../..' . '/src/abilities/infrastructure/author-seo-field-map.php',
+        'Yoast\\WP\\SEO\\Abilities\\Infrastructure\\Author_SEO_Meta_Writer' => __DIR__ . '/../..' . '/src/abilities/infrastructure/author-seo-meta-writer.php',
         'Yoast\\WP\\SEO\\Abilities\\Infrastructure\\Author_Schema_Field_Map' => __DIR__ . '/../..' . '/src/abilities/infrastructure/author-schema-field-map.php',
         'Yoast\\WP\\SEO\\Abilities\\Infrastructure\\Author_Schema_User_Meta_Repository' => __DIR__ . '/../..' . '/src/abilities/infrastructure/author-schema-user-meta-repository.php',
         'Yoast\\WP\\SEO\\Abilities\\Infrastructure\\Global_Setting_Field_Map' => __DIR__ . '/../..' . '/src/abilities/infrastructure/global-setting-field-map.php',
@@ -653,12 +658,14 @@ class ComposerStaticInit1909a4bec07ec13f0c8b7ca0ef808bd3
         'Yoast\\WP\\SEO\\Abilities\\Infrastructure\\Term_SEO_Meta_Writer' => __DIR__ . '/../..' . '/src/abilities/infrastructure/term-seo-meta-writer.php',
         'Yoast\\WP\\SEO\\Abilities\\User_Interface\\AI_Generate_Upsell' => __DIR__ . '/../..' . '/src/abilities/user-interface/ai-generate-upsell.php',
         'Yoast\\WP\\SEO\\Abilities\\User_Interface\\Abilities\\Abstract_Archive_And_Special_Page_SEO_Settings_Ability' => __DIR__ . '/../..' . '/src/abilities/user-interface/abilities/abstract-archive-and-special-page-seo-settings-ability.php',
+        'Yoast\\WP\\SEO\\Abilities\\User_Interface\\Abilities\\Abstract_Author_SEO_Data_Ability' => __DIR__ . '/../..' . '/src/abilities/user-interface/abilities/abstract-author-seo-data-ability.php',
         'Yoast\\WP\\SEO\\Abilities\\User_Interface\\Abilities\\Abstract_Post_SEO_Data_Ability' => __DIR__ . '/../..' . '/src/abilities/user-interface/abilities/abstract-post-seo-data-ability.php',
         'Yoast\\WP\\SEO\\Abilities\\User_Interface\\Abilities\\Abstract_SEO_Data_Ability' => __DIR__ . '/../..' . '/src/abilities/user-interface/abilities/abstract-seo-data-ability.php',
         'Yoast\\WP\\SEO\\Abilities\\User_Interface\\Abilities\\Abstract_Score_Ability' => __DIR__ . '/../..' . '/src/abilities/user-interface/abilities/abstract-score-ability.php',
         'Yoast\\WP\\SEO\\Abilities\\User_Interface\\Abilities\\Abstract_Set_Feature_Status_Ability' => __DIR__ . '/../..' . '/src/abilities/user-interface/abilities/abstract-set-feature-status-ability.php',
         'Yoast\\WP\\SEO\\Abilities\\User_Interface\\Abilities\\Abstract_Set_Option_Status_Ability' => __DIR__ . '/../..' . '/src/abilities/user-interface/abilities/abstract-set-option-status-ability.php',
         'Yoast\\WP\\SEO\\Abilities\\User_Interface\\Abilities\\Get_Archive_And_Special_Page_SEO_Settings_Ability' => __DIR__ . '/../..' . '/src/abilities/user-interface/abilities/get-archive-and-special-page-seo-settings-ability.php',
+        'Yoast\\WP\\SEO\\Abilities\\User_Interface\\Abilities\\Get_Author_SEO_Data_Ability' => __DIR__ . '/../..' . '/src/abilities/user-interface/abilities/get-author-seo-data-ability.php',
         'Yoast\\WP\\SEO\\Abilities\\User_Interface\\Abilities\\Get_Inclusive_Language_Scores_Ability' => __DIR__ . '/../..' . '/src/abilities/user-interface/abilities/get-inclusive-language-scores-ability.php',
         'Yoast\\WP\\SEO\\Abilities\\User_Interface\\Abilities\\Get_Post_SEO_Data_Ability' => __DIR__ . '/../..' . '/src/abilities/user-interface/abilities/get-post-seo-data-ability.php',
         'Yoast\\WP\\SEO\\Abilities\\User_Interface\\Abilities\\Get_Readability_Scores_Ability' => __DIR__ . '/../..' . '/src/abilities/user-interface/abilities/get-readability-scores-ability.php',
@@ -671,6 +678,7 @@ class ComposerStaticInit1909a4bec07ec13f0c8b7ca0ef808bd3
         'Yoast\\WP\\SEO\\Abilities\\User_Interface\\Abilities\\Set_X_Card_Status_Ability' => __DIR__ . '/../..' . '/src/abilities/user-interface/abilities/set-x-card-status-ability.php',
         'Yoast\\WP\\SEO\\Abilities\\User_Interface\\Abilities\\Set_Xml_Sitemap_Status_Ability' => __DIR__ . '/../..' . '/src/abilities/user-interface/abilities/set-xml-sitemap-status-ability.php',
         'Yoast\\WP\\SEO\\Abilities\\User_Interface\\Abilities\\Update_Archive_And_Special_Page_SEO_Settings_Ability' => __DIR__ . '/../..' . '/src/abilities/user-interface/abilities/update-archive-and-special-page-seo-settings-ability.php',
+        'Yoast\\WP\\SEO\\Abilities\\User_Interface\\Abilities\\Update_Author_SEO_Data_Ability' => __DIR__ . '/../..' . '/src/abilities/user-interface/abilities/update-author-seo-data-ability.php',
         'Yoast\\WP\\SEO\\Abilities\\User_Interface\\Abilities\\Update_Author_Schema_Ability' => __DIR__ . '/../..' . '/src/abilities/user-interface/abilities/update-author-schema-ability.php',
         'Yoast\\WP\\SEO\\Abilities\\User_Interface\\Abilities\\Update_Post_SEO_Data_Ability' => __DIR__ . '/../..' . '/src/abilities/user-interface/abilities/update-post-seo-data-ability.php',
         'Yoast\\WP\\SEO\\Abilities\\User_Interface\\Abilities\\Update_Site_Representation_Ability' => __DIR__ . '/../..' . '/src/abilities/user-interface/abilities/update-site-representation-ability.php',
@@ -826,7 +834,7 @@ class ComposerStaticInit1909a4bec07ec13f0c8b7ca0ef808bd3
         'Yoast\\WP\\SEO\\Conditionals\\Jetpack_Conditional' => __DIR__ . '/../..' . '/src/conditionals/jetpack-conditional.php',
         'Yoast\\WP\\SEO\\Conditionals\\Local_SEO_Active_Conditional' => __DIR__ . '/../..' . '/src/conditionals/local-seo-active-conditional.php',
         'Yoast\\WP\\SEO\\Conditionals\\Migrations_Conditional' => __DIR__ . '/../..' . '/src/conditionals/migrations-conditional.php',
-        'Yoast\\WP\\SEO\\Conditionals\\MyYoast_Connection_Conditional' => __DIR__ . '/../..' . '/src/conditionals/myyoast-connection-conditional.php',
+        'Yoast\\WP\\SEO\\Conditionals\\MyYoast_Connection_Conditional' => __DIR__ . '/../..' . '/src/deprecated/src/conditionals/myyoast-connection-conditional.php',
         'Yoast\\WP\\SEO\\Conditionals\\New_Premium_Or_Free_AI_Conditional' => __DIR__ . '/../..' . '/src/deprecated/src/conditionals/new-premium-or-free-ai-conditional.php',
         'Yoast\\WP\\SEO\\Conditionals\\New_Settings_Ui_Conditional' => __DIR__ . '/../..' . '/src/conditionals/new-settings-ui-conditional.php',
         'Yoast\\WP\\SEO\\Conditionals\\News_Conditional' => __DIR__ . '/../..' . '/src/conditionals/news-conditional.php',
@@ -1155,6 +1163,7 @@ class ComposerStaticInit1909a4bec07ec13f0c8b7ca0ef808bd3
         'Yoast\\WP\\SEO\\Helpers\\Route_Helper' => __DIR__ . '/../..' . '/src/helpers/route-helper.php',
         'Yoast\\WP\\SEO\\Helpers\\Sanitization_Helper' => __DIR__ . '/../..' . '/src/helpers/sanitization-helper.php',
         'Yoast\\WP\\SEO\\Helpers\\Schema\\Article_Helper' => __DIR__ . '/../..' . '/src/helpers/schema/article-helper.php',
+        'Yoast\\WP\\SEO\\Helpers\\Schema\\Graph_Helper' => __DIR__ . '/../..' . '/src/helpers/schema/graph-helper.php',
         'Yoast\\WP\\SEO\\Helpers\\Schema\\HTML_Helper' => __DIR__ . '/../..' . '/src/helpers/schema/html-helper.php',
         'Yoast\\WP\\SEO\\Helpers\\Schema\\ID_Helper' => __DIR__ . '/../..' . '/src/helpers/schema/id-helper.php',
         'Yoast\\WP\\SEO\\Helpers\\Schema\\Image_Helper' => __DIR__ . '/../..' . '/src/helpers/schema/image-helper.php',
@@ -1179,6 +1188,7 @@ class ComposerStaticInit1909a4bec07ec13f0c8b7ca0ef808bd3
         'Yoast\\WP\\SEO\\Initializers\\Initializer_Interface' => __DIR__ . '/../..' . '/src/initializers/initializer-interface.php',
         'Yoast\\WP\\SEO\\Initializers\\Migration_Runner' => __DIR__ . '/../..' . '/src/initializers/migration-runner.php',
         'Yoast\\WP\\SEO\\Initializers\\Plugin_Headers' => __DIR__ . '/../..' . '/src/initializers/plugin-headers.php',
+        'Yoast\\WP\\SEO\\Initializers\\Post_Meta_Rest_Fields' => __DIR__ . '/../..' . '/src/initializers/post-meta-rest-fields.php',
         'Yoast\\WP\\SEO\\Initializers\\Silence_Load_Textdomain_Just_In_Time_Notices' => __DIR__ . '/../..' . '/src/initializers/silence-load-textdomain-just-in-time-notices.php',
         'Yoast\\WP\\SEO\\Initializers\\Woocommerce' => __DIR__ . '/../..' . '/src/initializers/woocommerce.php',
         'Yoast\\WP\\SEO\\Integrations\\Abstract_Exclude_Post_Type' => __DIR__ . '/../..' . '/src/integrations/abstract-exclude-post-type.php',
@@ -1669,6 +1679,7 @@ class ComposerStaticInit1909a4bec07ec13f0c8b7ca0ef808bd3
         'Yoast\\WP\\SEO\\Surfaces\\Values\\Meta' => __DIR__ . '/../..' . '/src/surfaces/values/meta.php',
         'Yoast\\WP\\SEO\\Task_List\\Application\\Configuration\\Task_List_Configuration' => __DIR__ . '/../..' . '/src/task-list/application/configuration/task-list-configuration.php',
         'Yoast\\WP\\SEO\\Task_List\\Application\\Endpoints\\Endpoints_Repository' => __DIR__ . '/../..' . '/src/task-list/application/endpoints/endpoints-repository.php',
+        'Yoast\\WP\\SEO\\Task_List\\Application\\Recent_Content\\Recent_Content_Collector_Interface' => __DIR__ . '/../..' . '/src/task-list/application/recent-content/recent-content-collector-interface.php',
         'Yoast\\WP\\SEO\\Task_List\\Application\\Tasks\\Child_Tasks\\Child_Task_Trait' => __DIR__ . '/../..' . '/src/task-list/application/tasks/child-tasks/child-task-trait.php',
         'Yoast\\WP\\SEO\\Task_List\\Application\\Tasks\\Child_Tasks\\Content_Score_Child_Task_Trait' => __DIR__ . '/../..' . '/src/task-list/application/tasks/child-tasks/content-score-child-task-trait.php',
         'Yoast\\WP\\SEO\\Task_List\\Application\\Tasks\\Child_Tasks\\Improve_Content_Readability_Child' => __DIR__ . '/../..' . '/src/task-list/application/tasks/child-tasks/improve-content-readability-child.php',
@@ -1788,9 +1799,9 @@ class ComposerStaticInit1909a4bec07ec13f0c8b7ca0ef808bd3
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit1909a4bec07ec13f0c8b7ca0ef808bd3::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit1909a4bec07ec13f0c8b7ca0ef808bd3::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit1909a4bec07ec13f0c8b7ca0ef808bd3::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit8457b57d03e1152a1b1be6fe228636e3::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit8457b57d03e1152a1b1be6fe228636e3::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit8457b57d03e1152a1b1be6fe228636e3::$classMap;
 
         }, null, ClassLoader::class);
     }

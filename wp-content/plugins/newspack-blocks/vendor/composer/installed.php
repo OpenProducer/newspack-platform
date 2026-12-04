@@ -3,7 +3,7 @@
         'name' => 'automattic/newspack-blocks',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => 'f1556e07ba252ee2b09a8b40cddae409aab7c353',
+        'reference' => '030e6526eef9e47ee75fe75bab129a60aad7668f',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'automattic/newspack-blocks' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => 'f1556e07ba252ee2b09a8b40cddae409aab7c353',
+            'reference' => '030e6526eef9e47ee75fe75bab129a60aad7668f',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
